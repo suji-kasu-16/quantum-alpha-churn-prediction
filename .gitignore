@@ -1,0 +1,11 @@
+# Large datasets & competition files
+*.csv
+
+# Virtual environments
+.venv/
+venv/
+
+# Model temp / cache files
+catboost_info/
+__pycache__/
+.ipynb_checkpoints/
