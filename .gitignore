@@ -1,6 +1,3 @@
-# Large datasets & competition files
-*.csv
-
 # Virtual environments
 .venv/
 venv/
